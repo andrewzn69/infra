@@ -11,5 +11,5 @@ ingressClass:
 cloudflared:
   image:
     repository: docker.io/cloudflare/cloudflared
-    tag: latest@sha256:072c067d25ccbe61d46e18f0d0723255f2bb5304f7317caa95b27031520ff92c
+    tag: latest@sha256:1984c699f48667554b8249e4f4953bf3d217ec20a9f6974a3770fb79712087e4
   protocol: http2
